@@ -1,0 +1,5 @@
+x=int(input("enter number"))
+y=int(input("enter number"))
+z=int(input("enter number"))
+max_num=max(x,y,z)
+print(max_num)
